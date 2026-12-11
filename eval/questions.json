@@ -1,0 +1,22 @@
+[
+  {"question": "How many remote days per week can I work on a hybrid arrangement?", "expected_source": "remote_work_policy.md", "must_contain": "three remote days"},
+  {"question": "What are the core collaboration hours?", "expected_source": "remote_work_policy.md", "must_contain": "11:00 to 15:00"},
+  {"question": "How much money do I get to buy a desk and chair for working from home?", "expected_source": "remote_work_policy.md", "must_contain": "500 USD"},
+  {"question": "For how long can I work from another country?", "expected_source": "remote_work_policy.md", "must_contain": "30 calendar days"},
+  {"question": "What's the daily food budget when travelling abroad for work?", "expected_source": "expense_policy.md", "must_contain": "100 USD for international"},
+  {"question": "Can I fly premium economy on a long flight?", "expected_source": "expense_policy.md", "must_contain": "premium economy"},
+  {"question": "Who has to approve an expense of 3,000 dollars?", "expected_source": "expense_policy.md", "must_contain": "Expenses above 1,000 USD"},
+  {"question": "When do I need a receipt?", "expected_source": "expense_policy.md", "must_contain": "25 USD or more"},
+  {"question": "What is the minimum password length?", "expected_source": "it_security_guidelines.md", "must_contain": "14 characters"},
+  {"question": "I lost my laptop on the train, what should I do?", "expected_source": "it_security_guidelines.md", "must_contain": "within one hour"},
+  {"question": "How quickly must security patches be installed?", "expected_source": "it_security_guidelines.md", "must_contain": "within seven days"},
+  {"question": "Which equipment can I choose before starting?", "expected_source": "onboarding_guide.md", "must_contain": "MacBook Pro"},
+  {"question": "When is the deadline to sign up for health insurance?", "expected_source": "onboarding_guide.md", "must_contain": "30 days from your start date"},
+  {"question": "How many vacation days do I get each year?", "expected_source": "leave_policy.md", "must_contain": "24 days"},
+  {"question": "Can unused holiday be moved to next year?", "expected_source": "leave_policy.md", "must_contain": "five unused days"},
+  {"question": "How long is parental leave for the main caregiver?", "expected_source": "leave_policy.md", "must_contain": "26 weeks"},
+  {"question": "What uptime does the Enterprise plan guarantee?", "expected_source": "product_faq.md", "must_contain": "99.9 percent"},
+  {"question": "How much does the Team plan cost?", "expected_source": "product_faq.md", "must_contain": "25 USD per user"},
+  {"question": "Which data regions can customers choose?", "expected_source": "product_faq.md", "must_contain": "European Union"},
+  {"question": "Is there a free trial?", "expected_source": "product_faq.md", "must_contain": "14-day free trial"}
+]
