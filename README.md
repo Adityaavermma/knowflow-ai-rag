@@ -26,10 +26,6 @@ and test everything right away.
 8. [The Streamlit app](#8-the-streamlit-app)
 9. [Evaluation: Hit@k and MRR](#9-evaluation-hitk-and-mrr)
 10. [Results from this code](#10-results-from-this-code)
-11. [Exercises](#11-exercises)
-12. [Interview questions](#12-interview-questions)
-13. [Explaining the project in 60 seconds](#13-explaining-the-project-in-60-seconds)
-14. [Honest notes](#14-honest-notes)
 
 ---
 
